@@ -33,5 +33,8 @@ class Inventario:
         self.productos[id]["cantidad"] = nueva_cantidad
     
     def listar_productos(self):
-        return list(self.productos.values())
+        return [
+            {"id": id, **datos}
+            for id, datos in self.productos.items()
+        ]
     
