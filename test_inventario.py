@@ -18,3 +18,9 @@ def test_actualizar_cantidad():
     producto = inventario.consultar_producto("1")
 
     assert producto["cantidad"] == 20
+
+def test_consultar_producto_inexistente():
+    inventario = Inventario()
+
+    with pytest.raises(ValueError):
+        inventario.consultar_producto("1")
