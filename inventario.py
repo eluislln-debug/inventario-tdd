@@ -31,3 +31,7 @@ class Inventario:
     def actualizar_cantidad(self, id, nueva_cantidad):
         self._verificar_existencia(id)
         self.productos[id]["cantidad"] = nueva_cantidad
+    
+    def listar_productos(self):
+        return list(self.productos.values())
+    
