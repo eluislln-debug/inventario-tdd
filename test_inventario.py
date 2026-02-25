@@ -9,3 +9,12 @@ def test_registrar_producto():
     producto = inventario.consultar_producto("1")
     assert producto["nombre"] == "Laptop"
     assert producto["cantidad"] == 10
+
+def test_actualizar_cantidad():
+    inventario = Inventario()
+    inventario.registrar_producto("1", "Laptop", 10)
+
+    inventario.actualizar_cantidad("1", 20)
+    producto = inventario.consultar_producto("1")
+
+    assert producto["cantidad"] == 20

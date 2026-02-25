@@ -14,3 +14,5 @@ class Inventario:
 
     def consultar_producto(self, id):
         return self.productos[id]
+    
+    
