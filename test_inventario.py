@@ -24,3 +24,12 @@ def test_consultar_producto_inexistente():
 
     with pytest.raises(ValueError):
         inventario.consultar_producto("1")
+
+def test_listar_productos():
+    inventario = Inventario()
+    inventario.registrar_producto("1", "Laptop", 10)
+    inventario.registrar_producto("2", "Mouse", 5)
+
+    productos = inventario.listar_productos()
+
+    assert len(productos) == 2
