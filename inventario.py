@@ -15,4 +15,6 @@ class Inventario:
     def consultar_producto(self, id):
         return self.productos[id]
     
+    def actualizar_cantidad(self, id, nueva_cantidad):
+        self.productos[id]["cantidad"] = nueva_cantidad
     
