@@ -5,6 +5,8 @@ class Inventario:
         self.productos = {}
 
     def registrar_producto(self, id, nombre, cantidad):
+        if id in self.productos:
+            raise ValueError("Producto ya existe")
         self.productos[id] = {
             "nombre": nombre,
             "cantidad": cantidad
