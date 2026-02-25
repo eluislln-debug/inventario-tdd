@@ -1,5 +1,5 @@
 # test_inventario.py
-
+import pytest
 from inventario import Inventario
 
 def test_registrar_producto():

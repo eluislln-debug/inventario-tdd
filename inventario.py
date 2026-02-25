@@ -20,3 +20,7 @@ class Inventario:
             raise ValueError("Producto no encontrado")
         self.productos[id]["cantidad"] = nueva_cantidad
     
+    def consultar_producto(self, id):
+        if id not in self.productos:
+            raise ValueError("Producto no encontrado")
+        return self.productos[id]
